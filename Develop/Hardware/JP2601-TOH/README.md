@@ -190,8 +190,17 @@ Two letter strings were chosen for keys to save space and provide sufficient ext
 | PS  | String  | Product website URL |
 | PO  | Boolean | Leave power out enabled after detection |
 | PI  | Boolean | Whether this is a power input TOH |
+| FW  | String  | Firmware version |
+| RE  | Integer | Revision |
 
 The table may be extended to support more keys in the future.
+
+**FW** is a free form description of the firmware version on TOH.
+It may be used by controlling service to detect the version of the running firmware.
+TOH daemon does not use it for anything other than display purposes.
+
+**RE** allows for additional configuration files to be read.
+As an example, it can be hardware revision to allow for design changes, and it must be between 0 and 65,535.
 
 ### TOH daemon
 
