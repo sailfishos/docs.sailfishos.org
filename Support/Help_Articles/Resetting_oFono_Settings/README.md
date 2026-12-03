@@ -8,7 +8,7 @@ nav_order: 670
 
 It may be that it is not possible to turn mobile data on by tapping the top most item in Settings > Mobile networks. The following tricks may be of help. 
 
-Before that, try using the **[oFono Logger](https://jolla.zendesk.com/hc/en-us/articles/115011240387)** approach.
+Before that, try using the **[Collect oFono Logs](/Support/Help_Articles/Collecting_Logs/Collect_oFono_Logs/)** approach.
 
 ### Trick 1
 

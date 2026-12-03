@@ -176,7 +176,7 @@ The next sync should be a "clean sync" which should pull in all of the events fr
 Trigger a sync cycle by opening up "Settings > Accounts". Then long-tap the account to be synced. Tap "Sync" in the pop-up menu.
  
 ## Collecting of logs
-This [article](https://jolla.zendesk.com/hc/en-us/articles/115011963227) explains how to collect logs concerning the sync of various accounts.
+This [article](/Support/Help_Articles/Collecting_Logs/Collect_Synchronization_Logs/) explains how to collect logs concerning the sync of various accounts.
 
 ## Deleting calendar database forcefully
 
