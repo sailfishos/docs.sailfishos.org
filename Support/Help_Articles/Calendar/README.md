@@ -112,6 +112,11 @@ To manage your calendars:
 
 NOTE: Your accounts in Settings > Accounts dictate which calendars appear in the pulley menu.
 
+## Regional settings
+The Calendar application is following conventions set by the the regional settings (Language) of your device. If, for example, you are seeing weeks starting with Sunday, but would like Monday as first day of the week, you have to change your device language from a region where this is common (e.g. from English (UK) to English (US))
+
+Changing the device language is described in [Language settings](/Support/Help_Articles/Language_Settings/).
+
 ## Visibility of calendars
 On the left-hand side, you will see a column of dots brightly lit. Tapping on a brightly glowing dot will make it darker, and the corresponding calendar will no longer be visible. If you want to make a calendar visible again, simply press the globe until it’s bright again.
 
@@ -176,7 +181,7 @@ The next sync should be a "clean sync" which should pull in all of the events fr
 Trigger a sync cycle by opening up "Settings > Accounts". Then long-tap the account to be synced. Tap "Sync" in the pop-up menu.
  
 ## Collecting of logs
-This [article](https://jolla.zendesk.com/hc/en-us/articles/115011963227) explains how to collect logs concerning the sync of various accounts.
+This [article](/Support/Help_Articles/Collecting_Logs/Collect_Synchronization_Logs/) explains how to collect logs concerning the sync of various accounts.
 
 ## Deleting calendar database forcefully
 
