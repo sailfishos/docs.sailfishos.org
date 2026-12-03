@@ -77,7 +77,7 @@ If you make any changes to a build target on the build engine, be sure to re-syn
 
 ## How do I install packages to emulator?
 
-See [Advanced techniques](https://docs.sailfishos.org/Develop/Apps/Tutorials/Building_packages_-_advanced_techniques/) when using using sfdk tool.
+See [Advanced techniques](/Develop/Apps/Tutorials/Building_packages_-_advanced_techniques/) when using using sfdk tool.
 
 Alternatively you can use scp as follows.
 
