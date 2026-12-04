@@ -164,7 +164,7 @@ The ID is considered as reserved once the PR has been merged.
 | Entity | Vendor ID |
 |--------|-----------|
 | Reserved for TOH development | 0x0000 |
-| Jolla Mobile Ltd | 0x0001 |
+| [Jolla Mobile Ltd](https://jolla.com/) | 0x0001 |
 | [Lorenz Graf](https://lorenz-graf.com/) | 0x0002 |
 
 #### Payload data
