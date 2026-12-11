@@ -64,7 +64,7 @@ This directory contains the avatars of contacts synced with the Google service.
 $MYHOME/.local/share/commhistory/
 ```
 
-This directory contains SQL database ("commhistory.db*") of text messages. We also have the related document ["Exporting SMS and MMS messages"](https://jolla.zendesk.com/hc/en-us/articles/203569178).
+This directory contains SQL database ("commhistory.db*") of text messages. We also have the related document ["Exporting as Text"](/Support/Help_Articles/Messages/Messages_Exporting_as_Text/)
 
 ## Notes
 ```
