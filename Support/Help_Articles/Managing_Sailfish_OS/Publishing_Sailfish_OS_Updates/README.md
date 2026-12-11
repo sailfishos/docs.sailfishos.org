@@ -45,7 +45,7 @@ This is Early Access in a nutshell:
 
 Sailfish OS updates are rolled out to all users typically one week after the Early Access release or as soon as we are confident that we have fixed all major issues.
 
-The final and official Sailfish OS releases are listed in [this table](https://docs.sailfishos.org/Support/Releases/).
+The final and official Sailfish OS releases are listed in [this table](/Support/Releases/).
 
 
 

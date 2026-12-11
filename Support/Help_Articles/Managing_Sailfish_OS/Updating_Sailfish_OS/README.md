@@ -108,7 +108,7 @@ With "early versions" we mean Sailfish OS updates of generations 1, 2, and 3.
 
 ### The update path and Stop Releases
 
-There are several so-called **[Stop Releases](https://docs.sailfishos.org/Support/Releases/)** in the Sailfish OS update path. A stop release brings in some critical changes that make it possible to install the subsequent updates.
+There are several so-called **[Stop Releases](/Support/Releases/)** in the Sailfish OS update path. A stop release brings in some critical changes that make it possible to install the subsequent updates.
 Stop releases are mandatory intermediate steps in the update path through which the update process must traverse if the current OS version of the device is from the past.
 
 The reason for the current version being from the past would be that you have performed the _factory reset_ which automatically reverts the system to the original OS version installed on the device.
@@ -116,11 +116,11 @@ The reason for the current version being from the past would be that you have pe
 If you always download and install the new OS release when it becomes available then there is no hassle with the stop releases. You would not even notice that they exist!
 
 **NOTE for the users of Xperia devices:**
-Instead of performing the factory reset, we recommend **reinstalling** ("flashing") the latest Sailfish OS version over a USB cable to your Xperia device. In this way, you will avoid the nuisance of stop releases. Read here the **[comparison of flashing and resetting](https://docs.sailfishos.org/Support/Help_Articles/Tips_and_Tricks/#total-device-reset)**.
+Instead of performing the factory reset, we recommend **reinstalling** ("flashing") the latest Sailfish OS version over a USB cable to your Xperia device. In this way, you will avoid the nuisance of stop releases. Read here the **[comparison of flashing and resetting](/Support/Help_Articles/Tips_and_Tricks/#total-device-reset)**.
 
 ### The Stop Releases are listed at Sailfish OS Docs
 
-If you start updating your device from an early release, your device will have to download and install all of the **[Stop Releases](https://docs.sailfishos.org/Support/Releases/)** between the current release on the phone and the latest available release.
+If you start updating your device from an early release, your device will have to download and install all of the **[Stop Releases](/Support/Releases/)** between the current release on the phone and the latest available release.
 
 The phone will automatically suggest the next stop release in "_Settings > System > Sailfish OS update_".
 
@@ -148,7 +148,7 @@ reboot                 ## Restart device
 **(*)** NOTE: Use the next stop release counted from the current OS version of your phone. You must traverse through all stop releases, and only after the last one of them you can "version dup" to the latest OS version. Otherwise, there is a great risk of breaking your device.
 
 Q: What is my next stop release?
-A: Check the current OS version of your device in "_Settings > About product_" (or "_Settings > Info > About product_" on some very old Sailfish 1 releases). Then look at the **[list of stop releases](https://docs.sailfishos.org/Support/Releases/)**. If your current version is let's say 1.1.6, then the next stop release would be 1.1.7.28. Note that you only need to go through the top-most one on each table row. For instance, from 4.4 you can update to 4.5.0.25 without first going to 4.5.0.24.
+A: Check the current OS version of your device in "_Settings > About product_" (or "_Settings > Info > About product_" on some very old Sailfish 1 releases). Then look at the **[list of stop releases](/Support/Releases/)**. If your current version is let's say 1.1.6, then the next stop release would be 1.1.7.28. Note that you only need to go through the top-most one on each table row. For instance, from 4.4 you can update to 4.5.0.25 without first going to 4.5.0.24.
 
 Q: If I have OS version **1.0.0.5** on my device which steps do I need to take to update it to the latest version?
 A: Unfortunately, all of the following:
@@ -248,7 +248,7 @@ The only way to "downgrade" is to use the **[factory reset](/Support/Help_Articl
 
 ## Updating by reinstalling Sailfish OS
 
-If getting or installing a Sailfish OS update keeps failing for unknown reasons on an Xperia device then please consider **[reinstalling Sailfish OS](https://docs.sailfishos.org/Support/Help_Articles/Reinstalling_Sailfish_OS/)** to the device.
+If getting or installing a Sailfish OS update keeps failing for unknown reasons on an Xperia device then please consider **[reinstalling Sailfish OS](/Support/Help_Articles/Reinstalling_Sailfish_OS/)** to the device.
 
 Given that you have a valid Sailfish OS licence on your Jolla account for your Xperia phone, you can download the latest Sailfish OS version from **[Jolla Shop](https://shop.jolla.com/downloads/)** and reinstall it.
 
@@ -437,6 +437,6 @@ ssu er <_repository-name_> 
 ## Reinstall the OS - do not update
 
 
-If you have an Xperia phone it may be easiest to reinstall the OS onto it. See **[these instructions](https://docs.sailfishos.org/Support/Help_Articles/Reinstalling_Sailfish_OS/)**.
+If you have an Xperia phone it may be easiest to reinstall the OS onto it. See **[these instructions](/Support/Help_Articles/Reinstalling_Sailfish_OS/)**.
 
 The benefit of this approach is that you will get the latest OS version directly, without traversing the multiple stop releases of the update path.
