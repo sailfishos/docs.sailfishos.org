@@ -48,6 +48,7 @@ TOH should not provide its own pull-ups on SCL and SDA pins.
 
 ID pin and INT pin use are described later in [Detecting TOH presence and type](#detecting-toh-presence-and-type).
 ID and INT pins should not be connected to 3.3 V or 5 V.
+They also should not be powered from external sources when the device's 5 V output is off.
 
 ## Dimensions, pin locations and mounting points
 
@@ -75,7 +76,10 @@ Every TOH should connect INT to ground by default so that attachment can be dete
 Grounding INT pin can be achieved via straight connection to ground if TOH does not need to control INT pin.
 Internally INT pin is pulled to 1.8 V and the device has a current limiting resistor for it.
 If TOH needs to control INT pin, then it should use a pull-down resistor between 1 kohm and 2.7 kohm on INT pin.
+
 The default is to always pull INT pin low but TOH can set the pin high (max. 1.8 V) once it has been given permission to use INT from the device and it needs to send an interrupt.
+Note that any TOH that may be externally powered should take care to not pull INT high when it is not pulled up by the device.
+This can be best ensured by only pulling INT up when 5 V output is powered on.
 
 When TOH is attached the device sees an interrupt on INT pin and checks ID pin voltage set by the pull-down resistor.
 Depending on the voltage the next step may be to turn on 5 V on power output pin and read I²C memory chip at address 0x50.
@@ -160,7 +164,7 @@ The ID is considered as reserved once the PR has been merged.
 | Entity | Vendor ID |
 |--------|-----------|
 | Reserved for TOH development | 0x0000 |
-| Jolla Mobile Ltd | 0x0001 |
+| [Jolla Mobile Ltd](https://jolla.com/) | 0x0001 |
 | [Lorenz Graf](https://lorenz-graf.com/) | 0x0002 |
 
 #### Payload data
@@ -186,8 +190,17 @@ Two letter strings were chosen for keys to save space and provide sufficient ext
 | PS  | String  | Product website URL |
 | PO  | Boolean | Leave power out enabled after detection |
 | PI  | Boolean | Whether this is a power input TOH |
+| FW  | String  | Firmware version |
+| RE  | Integer | Revision |
 
 The table may be extended to support more keys in the future.
+
+**FW** is a free form description of the firmware version on TOH.
+It may be used by controlling service to detect the version of the running firmware.
+TOH daemon does not use it for anything other than display purposes.
+
+**RE** allows for additional configuration files to be read.
+As an example, it can be hardware revision to allow for design changes, and it must be between 0 and 65,535.
 
 ### TOH daemon
 
