@@ -161,7 +161,7 @@ The ID is considered as reserved once the PR has been merged.
 |--------|-----------|
 | Reserved for TOH development | 0x0000 |
 | Jolla Mobile Ltd | 0x0001 |
-| Lorenz Graf | 0x0002 |
+| [Lorenz Graf](https://lorenz-graf.com/) | 0x0002 |
 
 #### Payload data
 
