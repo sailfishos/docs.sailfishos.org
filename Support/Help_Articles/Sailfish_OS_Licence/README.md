@@ -61,7 +61,7 @@ Sailfish OS **Free licence** is a trial version for the Xperia product variants.
 
 Sailfish OS **Full licence** entitles you to use all commercial components (including Android AppSupport) on the Xperia™ 10 III, Xperia™ 10 II, Xperia™ 10, and Xperia™ XA2 devices. The same applies to the Xperia™ X devices, however, the Android support on those devices is the older version that corresponds to Android version 4.4.
 
-This is the list of **[supported devices](https://docs.sailfishos.org/Support/Supported_Devices/)**.
+This is the list of **[supported devices](/Support/Supported_Devices/)**.
 
 The table "What you get" in Jolla Shop shows **[what the licences cover](https://shop.jolla.com/)**.
 

@@ -134,7 +134,7 @@ Sailfish OS release 4.3.0 brings the signing of the Android system image. The pr
 
 **Q: My device cannot fully boot up to the Home view. I suspect Android AppSupport is causing trouble. How can I disable it?**
 
-Make an [SSH connection](https://docs.sailfishos.org/Support/Help_Articles/SSH_and_SCP/) to the phone.
+Make an [SSH connection](/Support/Help_Articles/SSH_and_SCP/) to the phone.
 
 Issue the following commands:
 ```

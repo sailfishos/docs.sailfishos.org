@@ -9,7 +9,7 @@ nav_order: 2000
 
 This document explains how to copy the text of SMS, MMS and IM messages from the SQLite database of the Sailfish OS to CSV files, making it possible to **process the text** further with a spreadsheet program. Note: the attachments of MMS messages must be handled separately - they cannot be included in the CSV files.
 
-If you just want to save your messages without the need to edit the texts, use the Sailfish **[Backup](https://docs.sailfishos.org/Support/Help_Articles/Backup/)**. A backup restored to the phone will make the saved messages appear in the Messages app again. Alternatively, save a dump from the database to a file and import it back to the phone later by following **[these instructions](https://docs.sailfishos.org/Reference/Sailfish_OS_Cheat_Sheet/#messages)**.
+If you just want to save your messages without the need to edit the texts, use the Sailfish **[Backup](/Support/Help_Articles/Backup/)**. A backup restored to the phone will make the saved messages appear in the Messages app again. Alternatively, save a dump from the database to a file and import it back to the phone later by following **[these instructions](/Reference/Sailfish_OS_Cheat_Sheet/#messages)**.
 
 # Preparations
 
