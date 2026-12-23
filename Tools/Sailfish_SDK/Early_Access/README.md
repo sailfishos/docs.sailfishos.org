@@ -40,28 +40,28 @@ Please, remember, that the Early Access build targets should not be used for sub
 
 The latest Sailfish SDK Early Access release can be downloaded for Linux, macOS and Windows platforms from below.
 
-### **Sailfish SDK 3.13**
+### **Sailfish SDK 3.14**
 
 | Linux                                                                                                                                 | macOS                                                                                                                         | Windows                                                                                                                               |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| [**SailfishSDK-3.13.5-linux64-online.run**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-linux64-online.run) | [**SailfishSDK-3.13.5-mac-online.dmg**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-mac-online.dmg) | [**SailfishSDK-3.13.5-windows-online.exe**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-windows-online.exe) |
+| [**SailfishSDK-3.14.2-linux64-online.run**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-linux64-online.run) | [**SailfishSDK-3.14.2-mac-online.dmg**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-mac-online.dmg) | [**SailfishSDK-3.14.2-windows-online.exe**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-windows-online.exe) |
 
 **Please, read the section [Installing the Early Access SDK](/Tools/Sailfish_SDK/Early_Access#installing-the-early-access-sdk) before using these installers. The Early Access SDK repository should be taken into use before installation.**
 
 ### Release Notes
 
-The release notes for this SDK release are available at [Sailfish OS Forum](https://forum.sailfishos.org/t/30094).
+The release notes for this SDK release are available at [Sailfish OS Forum](https://forum.sailfishos.org/t/38301).
 
 ### All Download Options
 
 | Filename                                                                                                                                   | Size                    | MD5 Hash                                                                                                                                 |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| [**SailfishSDK-3.13.5-linux64-online.run**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-linux64-online.run)   | 29M (30408560 bytes)    | [**20fbb809a4ad27b71444a2081d56ca84**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-linux64-online.run.md5)  |
-| [**SailfishSDK-3.13.5-linux64-offline.run**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-linux64-offline.run) | 2.3G (2382585831 bytes) | [**5bf57880d4124148b9db304a3d41133a**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-linux64-offline.run.md5) |
-| [**SailfishSDK-3.13.5-mac-online.dmg**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-mac-online.dmg)           | 12M (11840192 bytes)    | [**cb7143e8df75206fb083ddadaae81225**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-mac-online.dmg.md5)      |
-| [**SailfishSDK-3.13.5-mac-offline.dmg**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-mac-offline.dmg)         | 2.1G (2246292203 bytes) | [**9ccceb0561ca6a0811d3749adf89c034**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-mac-offline.dmg.md5)     |
-| [**SailfishSDK-3.13.5-windows-online.exe**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-windows-online.exe)   | 25M (25211084 bytes)    | [**950e1a13d9171924ea8f484c3a846874**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-windows-online.exe.md5)  |
-| [**SailfishSDK-3.13.5-windows-offline.exe**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-windows-offline.exe) | 2.2G (2276387888 bytes) | [**86b828d732f1dafc3198df8870839ae5**](https://releases.sailfishos.org/sdk/installers/3.13.5/SailfishSDK-3.13.5-windows-offline.exe.md5) |
+| [**SailfishSDK-3.14.2-linux64-online.run**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-linux64-online.run)   | 29M (30408561 bytes)    | [**6215adba966aff6b41940f8f07403892**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-linux64-online.run.md5)  |
+| [**SailfishSDK-3.14.2-linux64-offline.run**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-linux64-offline.run) | 2.3G (2366922569 bytes) | [**5f4f76befa1644e2c9b590cc6191f26f**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-linux64-offline.run.md5) |
+| [**SailfishSDK-3.14.2-mac-online.dmg**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-mac-online.dmg)           | 12M (11839584 bytes)    | [**43d701e9a7a993b0047ec312e188e989**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-mac-online.dmg.md5)      |
+| [**SailfishSDK-3.14.2-mac-offline.dmg**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-mac-offline.dmg)         | 2.1G (2230614028 bytes) | [**c999d28d5dcd005655e5c7c38bea1f56**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-mac-offline.dmg.md5)     |
+| [**SailfishSDK-3.14.2-windows-online.exe**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-windows-online.exe)   | 25M (25211085 bytes)    | [**d5612bd5b70bbd6ceadf2c014987a19b**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-windows-online.exe.md5)  |
+| [**SailfishSDK-3.14.2-windows-offline.exe**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-windows-offline.exe) | 2.2G (2260658115 bytes) | [**a5ce555762bfee245992052861be251d**](https://releases.sailfishos.org/sdk/installers/3.14.2/SailfishSDK-3.14.2-windows-offline.exe.md5) |
 
 Offline installers allow Sailfish SDK installation with VirtualBox-based build engine, latest build targets and latest emulator on hosts with limited network access.
 
