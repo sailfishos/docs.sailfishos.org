@@ -37,6 +37,8 @@ These are the known issues with the Sailfish SDK. If you have any questions, fee
  - Suspending under terminal (`^Z`) is not always possible
  - Not possible to run multiple builds simultaneously due to conflicts in package creation phase
  - sfdk called from a shell script under Windows/MSYS2 with the help of the `exec` shell built-in fails with the following error: `[D] SOFT ASSERT: "parentPidIt != parentPids.constEnd()" in file ...\session.cpp, line 279`. When creating a shell exec wrapper for sfdk on Windows, simply omit the `exec` keyword.
+ - MSYS2 inside Mintty is the only fully supported CLI environment on Windows (SDK 3.13 and older)
+ - MSYS2 inside Windows Terminal is the only fully supported CLI environment on Windows (SDK 3.14+)
 
 ### Sailfish SDK Build Engine
 
@@ -60,6 +62,7 @@ These are the known issues with the Sailfish SDK. If you have any questions, fee
   - Emulator might start flickering on slow computers.
   - Timeout problems connecting to emulator
   - Application covers near to the left/right screen edge are rendered incorrectly when emulator is running in landscape mode - part of the cover is darker.
+  - When attempting to close the emulator window, the only option offered is to power off the machine. This is the same as turning a computer off by unplugging the power cord — a corrupted installation may be the result. Prefer using the controls inside the IDE and/or `sfdk emulator stop` to close the emulator.
 
 ### General / Other
 
