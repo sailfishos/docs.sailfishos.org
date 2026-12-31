@@ -25,7 +25,7 @@ If we are lucky, this would turn the light above mobile data icon on.
 
 ### Trick 3
 
-Let's use the developer mode - this **[help article](https://docs.sailfishos.org/Support/Help_Articles/Enabling_Developer_Mode/)** explains how to enable and disable the Developer mode.
+Let's use the developer mode - this **[help article](/Support/Help_Articles/Enabling_Developer_Mode/)** explains how to enable and disable the Developer mode.
 Developer mode makes access deeper to Sailfish OS possible by allowing you to get the super-user rights ("root" rights). Also it installs the Terminal app to the device.
 
 1. Enable developer mode (if not enabled)

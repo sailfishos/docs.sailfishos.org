@@ -29,7 +29,7 @@ In this view, you can select the keyboards you need by tapping on "**Keyboards"*
 
 "**Active keyboard**" is the keyboard that will appear if you open an app to write something.
 
-_Note that the language of the user interface (menus etc.) is chosen in "Settings > System > Language" (see **[this document](https://docs.sailfishos.org/Support/Help_Articles/Language_Settings/)**)._
+_Note that the language of the user interface (menus etc.) is chosen in "Settings > System > Language" (see **[this document](/Support/Help_Articles/Language_Settings/)**)._
 
 Enabling **Allow split keyboard in landscape orientation** makes the horizontal keyboard appear divided into two parts, one for the left and the other for the right hand. The word suggestions appear in the middle. This is obviously for large screen devices like the Tablet to allow for faster typing.
 

@@ -116,7 +116,7 @@ The pictures below show the same views in Estonian and English. Estonian is used
 # Keyboard languages and layouts
 
 Most of the languages listed in the beginning of this document have keyboard layouts of their own.
-Keyboard languages and layouts are discussed in [this document](https://docs.sailfishos.org/Support/Help_Articles/Text_Input_Settings/).
+Keyboard languages and layouts are discussed in [this document](/Support/Help_Articles/Text_Input_Settings/).
 
 - - - - -
 [^1]: Ukrainian language is coming up on Sailfish 4.5.0

@@ -8,7 +8,7 @@ nav_order: 1000
 ---
 
 When experiencing issues related to Android applications, collecting logs might provide additional information as to what is causing the issue. 
-You will need to enable the **[Developer mode](https://docs.sailfishos.org/Support/Help_Articles/Enabling_Developer_Mode/)** for this. 
+You will need to enable the **[Developer mode](/Support/Help_Articles/Enabling_Developer_Mode/)** for this. 
 
 # Logcat tool 
 Logcat is a command-line tool that dumps a log of system messages from the Android driver subsystem. 
